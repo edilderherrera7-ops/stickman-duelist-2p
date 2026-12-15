@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.edilderherrera7_ops.twa",
+      "sha256_cert_fingerprints": [
+        "9F:86:ED:1C:49:2C:0D:AD:66:57:F4:85:01:1A:81:C4:5D:75:48:A4:2C:CD:D7:70:A1:64:EF:51:49:2A:DF:63"
+      ]
+    }
+  }
+]
