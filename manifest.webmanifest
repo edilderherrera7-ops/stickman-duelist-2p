@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Stickman Duelist 2P",
+  "short_name": "Duelist 2P",
+  "description": "Juego de peleas de stickmans para dos jugadores en el mismo celular.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0D1220",
+  "theme_color": "#0D1220",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
